@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493314412086",
+    "project_id": "budgetmanager-ce52e",
+    "storage_bucket": "budgetmanager-ce52e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493314412086:android:cdc3f52f224b9806bb9297",
+        "android_client_info": {
+          "package_name": "com.example.budget_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvQy5IpGz0j1QT-NQOXUhjfGloJeBWqnk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
